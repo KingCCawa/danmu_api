@@ -23,5 +23,8 @@
       "src": "/(.*)",
       "dest": "/danmu_api/worker.js"
     }
+  ],
+  "regions": [
+    "sin1"
   ]
 }
